@@ -1,4 +1,4 @@
-# Welcome to the VEAF-Open-Training-Mission wiki!
+# Welcome to the VEAF OpenTraining wiki!
 
 ***
 
