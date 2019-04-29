@@ -2,7 +2,7 @@
 
 Command helper: [veaf/marker/spawn/cas-mission](https://dcs-tools.kilik.fr/veaf/marker/spawn/cas-mission)
 
-Note: [more informations for CAS mission](spawn-cas-mission)
+Note: [more informations for CAS mission](marker-cas-mission)
 
 If no CAS mission has started, you can create one on "F10 Map", putting a text marker:
 
