@@ -38,12 +38,12 @@ Advanced features:
 * [Create Name points](marker-name-point)
 * [Spawn Smoke](marker-smoke)
 * [Spawn Flare](marker-flare)
-* [Spawn Cargo](marker/cargo)
+* [Spawn Cargo](marker-cargo)
 * [Carrier Ops](carrier-ops)
 
 ## Mission Specific features
 
 Informations (SITAC) and mission specific features.
 
-* [Caucasus](mission/caucasus)
-* [Persian gulf](mission/persian-gulf)
+* [Caucasus](mission-caucasus)
+* [Persian gulf](mission-persian-gulf)
