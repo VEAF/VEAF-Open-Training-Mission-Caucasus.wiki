@@ -28,11 +28,11 @@ Mitch and Zip
 ## Common features
 
 Available features on all Open Training Missions:
-* [CAS/Strike mission](marker/cas-mission)
-* [JTAC](marker/spawn-jtac)
-* [Units](marker/spawn-unit)
-* [Groups](marker/spawn-group)
-* [Convoys](marker/spawn-convoy)
+* [Create a CAS/Strike mission](marker/cas-mission)
+* [Spawn a JTAC](marker/spawn-jtac)
+* [Spawn custom Units](marker/spawn-unit)
+* [Spawn Groups](marker/spawn-group)
+* [Spawn Convoys](marker/spawn-convoy)
 
 Advanced features:
 * [Create Name points](marker/name-point)
