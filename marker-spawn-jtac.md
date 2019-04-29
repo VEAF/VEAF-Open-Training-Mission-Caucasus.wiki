@@ -8,6 +8,8 @@ Exemple:
 
 Command helper: [veaf/marker/spawn/jtac](https://dcs-tools.kilik.fr/veaf/marker/spawn/jtac)
 
-Note: JTAC are not visible by AI.
+Note: 
+* JTAC are not visible by AI.
+* JTAC are usable with F10 menu (CTLD scripts are included)
 
 Spawned JTAC with already used laser code will replace previous spawned JTAC.
