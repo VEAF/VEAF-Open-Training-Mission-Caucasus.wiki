@@ -21,23 +21,23 @@ Mitch and Zip
 
 ## How to start ?
 
-* [Create a simple (quick) strike mission](quick/strike-mission)
-* [Dogfight PVP](quick/pvp/dogfight)
-* [Air-Air PVE](quick/pve/air-air)
+* [Create a simple (quick) strike mission](quick-strike-mission)
+* [Dogfight PVP](quick-pvp-dogfight)
+* [Air-Air PVE](quick-pve-air-air)
 
 ## Common features
 
 Available features on all Open Training Missions:
-* [Create a CAS/Strike mission](marker/cas-mission)
-* [Spawn a JTAC](marker/spawn-jtac)
-* [Spawn custom Units](marker/spawn-unit)
-* [Spawn Groups](marker/spawn-group)
-* [Spawn Convoys](marker/spawn-convoy)
+* [Create a CAS/Strike mission](marker-cas-mission)
+* [Spawn a JTAC](marker-spawn-jtac)
+* [Spawn custom Units](marker-spawn-unit)
+* [Spawn Groups](marker-spawn-group)
+* [Spawn Convoys](marker-spawn-convoy)
 
 Advanced features:
-* [Create Name points](marker/name-point)
-* [Spawn Smoke](marker/smoke)
-* [Spawn Flare](marker/flare)
+* [Create Name points](marker-name-point)
+* [Spawn Smoke](marker-smoke)
+* [Spawn Flare](marker-flare)
 * [Spawn Cargo](marker/cargo)
 * [Carrier Ops](carrier-ops)
 
