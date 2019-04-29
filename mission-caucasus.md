@@ -29,6 +29,18 @@ KC-135MPRS Capabilities:
 |------|------------|--------|-------|----------|
 |Overlord | E-2D    | U251   | FL200 | 270kts   |
 
+## WAR Zone
 
+War Zone is a ground battle Blue VS Red.
 
+Possible missions are:
+- CAS (with aircrafts from Beslan or Tbilisi)
+- Transport support with helicopters (from Beslan)
 
+## QRA Zone
+
+Infinite QRA will spawn near QRA Zone, while trying to strike on Minevody.
+
+## SHIP Zone
+
+Anti ship missions are possible near SHIPS Zone.
