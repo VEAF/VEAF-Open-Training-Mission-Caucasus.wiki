@@ -5,6 +5,13 @@
 ![](https://i.imgur.com/YH8sLUD.jpg)
 [full image](https://i.imgur.com/YH8sLUD.jpg)
 
+## Aicraft Carriers
+
+| Name   | Type       | Tacan   | Freq.  | ILS       | Datalink | GndSpeed     |
+|--------|------------|---------|--------|-----------|----------|--------------|
+|Stennis | CVN-74     | 74X CVN | U305   | CHANNEL 1 | 321Mhz   | as required. |
+|Tarawa  | LHA-1      | 1X LHA  | U304   |           | 310Mhz   | as required. |
+
 ## Tankers
 
 | Name | Type       | Tacan   | Freq.  | Alt   | GndSpeed |
