@@ -1,3 +1,6 @@
+* pickup-zone: yes
+* rearming: yes
+
 ## Location
 * Alt: 6550 ft
 * UTM: 38T KM 640 343
