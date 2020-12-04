@@ -33,6 +33,7 @@ _to be completed_
 ### Blue FARPs
 
 * [FARP Aibgha](FARP-Aibgha)
+* [FARP Beslan North](FARP-Beslan-North)
 * [FARP Casimir](FARP-Casimir)
 * [FARP Java](FARP-Java)
 * [FARP Kaspi](FARP-Kaspi)
