@@ -1,49 +1,36 @@
-# Welcome to the VEAF OpenTraining wiki!
+# Welcome to the VEAF OpenTraining Caucasus wiki!
 
-***
+**_wiki refactoring in progress 12/2020_**
 
-This is the home of the Open Training and its scripts documentation.
+VEAF OpenTraining Caucasus is an open mission to practice aicraft training in the Caucasus Theater.
 
-All pages should be redacted in english, although french is accepted and will get translated.
+## Blue Missions
 
-Feel free to comment and/or contribute to this documentation effort !
+### Missions (A/A)
 
-***
+Missions could be launched from In-Game Radio Menu: F10 / VEAF / MISSIONS...
 
-On behalf of the whole VEAF,
+### Combat Zones (A/G)
 
-Mitch and Zip
+Combat Zones could be spawned from In-Game Radio Menu: F10 / VEAF / COMBAT ZONES...
 
-## How to play on VEAF DCS World Open Training Missions ?
+* [Road Block LM02](Combat-Zone-Road-Block-LM02)
 
-* DCS World (stable version): [download](https://www.digitalcombatsimulator.com/en/downloads/world/)
-* Simple Radio (recommended): [download](https://github.com/ciribob/DCS-SimpleRadioStandalone/releases)
+## Blue Bases
 
-## How to start ?
+### Blue Airports
+_to be completed_
+* [Batumi](Batumi)
+* [Kobuleti](Kobuleti)
+* [Kutaisi](Kutaisi)
 
-* [Create a simple (quick) strike mission](quick-strike-mission)
-* [Dogfight PVP](quick-pvp-dogfight)
-* [Air-Air PVE](quick-pve-air-air)
+### Blue FARPs
 
-## Common features
+* [FARP Casimir](FARP-Casimir)
+* [FARP LM02](FARP-LM02)
 
-Available features on all Open Training Missions:
-* [Create a CAS/Strike mission](marker-cas-mission)
-* [Spawn a JTAC](marker-spawn-jtac)
-* [Spawn custom Units](marker-spawn-unit)
-* [Spawn Groups](marker-spawn-group)
-* [Spawn Convoys](marker-spawn-convoy)
+_to be completed_
 
-Advanced features:
-* [Create Name points](marker-name-point)
-* [Spawn Smoke](marker-smoke)
-* [Spawn Flare](marker-flare)
-* [Spawn Cargo](marker-cargo)
-* [Carrier Ops](carrier-ops)
+## Red Bases
 
-## Mission Specific features
-
-Informations (SITAC) and mission specific features.
-
-* [Caucasus](mission-caucasus)
-* [Persian gulf](mission-persian-gulf)
+_to be completed_
