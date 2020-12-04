@@ -19,14 +19,18 @@ Combat Zones could be spawned from In-Game Radio Menu: F10 / VEAF / COMBAT ZONES
 ## Blue Bases
 
 ### Blue Airports
-_to be completed_
+
 * [Batumi](Batumi)
 * [Kobuleti](Kobuleti)
 * [Kutaisi](Kutaisi)
+* [Tbilisi](Tbilisi)
+
+_to be completed_
 
 ### Blue FARPs
 
 * [FARP Casimir](FARP-Casimir)
+* [FARP Java](FARP-Java)
 * [FARP Kaspi](FARP-Kaspi)
 * [FARP LM02](FARP-LM02)
 
