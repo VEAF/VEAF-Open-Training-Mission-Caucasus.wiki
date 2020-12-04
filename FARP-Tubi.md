@@ -9,5 +9,5 @@
 ## Near points (Blue)
 
 * [FARP Krasnaya](FARP-Krasnaya): 137/35
-* [FARP Lenthei](FARP-Lenthei): 137/40
+* [FARP Aibgha](FARP-Aibgha): 137/40
 * [Sochi Airport](Sochi): 159/42
