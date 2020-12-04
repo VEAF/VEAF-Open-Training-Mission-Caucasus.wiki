@@ -22,6 +22,7 @@ Combat Zones could be spawned from In-Game Radio Menu: F10 / VEAF / COMBAT ZONES
 ### Blue Airports
 
 * [Batumi](Batumi)
+* [Beslan](Beslan)
 * [Kobuleti](Kobuleti)
 * [Kutaisi](Kutaisi)
 * [Nalchik](Nalchik)
