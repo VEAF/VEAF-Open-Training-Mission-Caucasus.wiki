@@ -33,7 +33,10 @@ _to be completed_
 * [FARP Casimir](FARP-Casimir)
 * [FARP Java](FARP-Java)
 * [FARP Kaspi](FARP-Kaspi)
+* [FARP Krasnaya](FARP-Krasnaya)
 * [FARP LM02](FARP-LM02)
+* [FARP Ritsa](FARP-Ritsa)
+* [FARP Tubi](FARP-Tubi)
 
 _to be completed_
 
