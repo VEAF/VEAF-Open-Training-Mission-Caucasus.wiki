@@ -6,6 +6,8 @@ VEAF OpenTraining Caucasus is an open mission to practice aicraft training in th
 
 ## Blue Missions
 
+* [FREQ Plan](blue-freq-plan)
+
 ### Missions (A/A)
 
 Missions could be launched from In-Game Radio Menu: F10 / VEAF / MISSIONS...
@@ -47,6 +49,6 @@ _to be completed_
 * [FARP Ritsa](FARP-Ritsa)
 * [FARP Tubi](FARP-Tubi)
 
-## Red Bases
+# Red
 
 _to be completed_
