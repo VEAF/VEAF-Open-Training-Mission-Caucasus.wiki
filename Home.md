@@ -24,6 +24,7 @@ Combat Zones could be spawned from In-Game Radio Menu: F10 / VEAF / COMBAT ZONES
 * [Batumi](Batumi)
 * [Kobuleti](Kobuleti)
 * [Kutaisi](Kutaisi)
+* [Nalchik](Nalchik)
 * [Tbilisi](Tbilisi)
 
 _to be completed_
