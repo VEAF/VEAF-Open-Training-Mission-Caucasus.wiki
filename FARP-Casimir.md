@@ -1,6 +1,8 @@
 * pickup-zone: yes
 * rearming: yes
 
+![Screen_201204_151751](https://user-images.githubusercontent.com/10455897/101174265-f2413300-3643-11eb-91db-d9080c9c3764.png)
+
 ## Location
 * Alt: 6550 ft
 * UTM: 38T KM 640 343
