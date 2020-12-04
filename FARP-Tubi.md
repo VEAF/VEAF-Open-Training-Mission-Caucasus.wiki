@@ -1,5 +1,8 @@
 * pickup-zone: yes
 * rearming: yes
+* runway: grass
+
+![Screen_201204_145446](https://user-images.githubusercontent.com/10455897/101171920-be184300-3640-11eb-8b90-c3a9842e9571.png)
 
 ## Location
 * Alt: 1410 ft
