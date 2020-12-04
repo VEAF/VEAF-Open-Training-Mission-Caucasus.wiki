@@ -35,6 +35,7 @@ _to be completed_
 * [FARP Java](FARP-Java)
 * [FARP Kaspi](FARP-Kaspi)
 * [FARP Krasnaya](FARP-Krasnaya)
+* [FARP Lenthei](FARP-Lenthei)
 * [FARP LM02](FARP-LM02)
 * [FARP Ritsa](FARP-Ritsa)
 * [FARP Tubi](FARP-Tubi)
