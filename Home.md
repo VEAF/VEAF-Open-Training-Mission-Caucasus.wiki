@@ -27,6 +27,8 @@ Combat Zones could be spawned from In-Game Radio Menu: F10 / VEAF / COMBAT ZONES
 * [Kobuleti](Kobuleti)
 * [Kutaisi](Kutaisi)
 * [Nalchik](Nalchik)
+* [Sochi](Sochi)
+* [Sukhumi](Sukhumi)
 * [Tbilisi](Tbilisi)
 
 _to be completed_
