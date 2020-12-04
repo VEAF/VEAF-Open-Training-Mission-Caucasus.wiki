@@ -4,6 +4,8 @@ Russia is blocking a main road between Batumi and Tbilisi.
 
 Once zone is activated, an ENI convoy will arrive from the East 40 minutes later.
 
+![Screen_201204_111831](https://user-images.githubusercontent.com/10455897/101167725-a8078400-363a-11eb-9b82-7cfd5cc92ddc.png)
+
 ## Location
 * Alt: 6300 ft
 * UTM: 38T KM 946 122
@@ -16,3 +18,6 @@ Once zone is activated, an ENI convoy will arrive from the East 40 minutes later
 * [Kutaisi Airport](Kutaisi): KTS 44X 349/32
 * [Kobuleti Airport](Kobuleti): KBL 67X 294/34
 * [Batumi Airport](Batumi): BTM 16X 261/42
+* [FARP Java](FARP-Java): 047/77
+* [FARP Kaspi](FARP-Kaspi): 070/87
+* [Tbilisi Airport](Tbilisi): GTB 25X 081/108
