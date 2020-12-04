@@ -27,6 +27,7 @@ _to be completed_
 ### Blue FARPs
 
 * [FARP Casimir](FARP-Casimir)
+* [FARP Kaspi](FARP-Kaspi)
 * [FARP LM02](FARP-LM02)
 
 _to be completed_
