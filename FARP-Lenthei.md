@@ -8,7 +8,7 @@
 
 ## Near points (Blue)
 
-* [Kutaisi Airport](Kutaisi): 189/39
+* [Kutaisi Airport](Kutaisi): KTS 44X 189/39
 * [FARP Java](FARP-Java): 107/59
 * [Nalchik Airport](Nalchik): 035/60
 * [Sukhumi Airport](Sukhumi): 267/71
