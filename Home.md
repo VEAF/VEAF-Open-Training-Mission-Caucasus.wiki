@@ -14,6 +14,7 @@ Missions could be launched from In-Game Radio Menu: F10 / VEAF / MISSIONS...
 
 Combat Zones could be spawned from In-Game Radio Menu: F10 / VEAF / COMBAT ZONES...
 
+* [Kobuleti Training Range](Combat-Zone-Kobuleti-Training-Range)
 * [Road Block LM02](Combat-Zone-Road-Block-LM02)
 
 ## Blue Bases
