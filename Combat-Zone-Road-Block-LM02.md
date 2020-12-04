@@ -1,5 +1,3 @@
-# Mission: Combat Zone Road Block LM02
-
 ## Description
 
 Russia is blocking a main road between Batumi and Tbilisi.
