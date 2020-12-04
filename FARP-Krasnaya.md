@@ -8,7 +8,7 @@
 
 ## Near points (Blue)
 
-* [FARP Lenthei](FARP-Lenthei): 133/6
+* [FARP Aibgha](FARP-Aibgha): 133/6
 * [Sochi Airport](Sochi): 212/16
 * [FARP Ritsa](FARP-Ritsa): 107/22
 * [Gudauta Airport](Gudauta): 146/37
