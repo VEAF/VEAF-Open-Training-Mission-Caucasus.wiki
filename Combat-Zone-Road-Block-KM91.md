@@ -1,10 +1,17 @@
 ## Description
 
+![Screen_201204_111831](https://user-images.githubusercontent.com/10455897/101167725-a8078400-363a-11eb-9b82-7cfd5cc92ddc.png)
+
 Russia is blocking a main road between Batumi and Tbilisi.
 
 Once zone is activated, an ENI convoy will arrive from the East 40 minutes later.
 
-![Screen_201204_111831](https://user-images.githubusercontent.com/10455897/101167725-a8078400-363a-11eb-9b82-7cfd5cc92ddc.png)
+**requirements:**
+
+* CAP: no
+* SEAD: no
+* CAS: yes
+* STRIKE: yes
 
 ## Location
 * Alt: 6300 ft
