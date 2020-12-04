@@ -4,7 +4,7 @@
 ## Location
 * Alt: 5400 ft
 * UTM: 38T LM 011 230
-* L/T: N41°44'03" E042°36'31"
+* L/L: N41°44'03" E042°36'31"
 
 ## Near points (Blue)
 
