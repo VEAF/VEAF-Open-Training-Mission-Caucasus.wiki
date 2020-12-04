@@ -43,8 +43,6 @@ _to be completed_
 * [FARP Ritsa](FARP-Ritsa)
 * [FARP Tubi](FARP-Tubi)
 
-_to be completed_
-
 ## Red Bases
 
 _to be completed_
