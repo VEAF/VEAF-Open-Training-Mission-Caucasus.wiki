@@ -1,5 +1,3 @@
-# FARP LM02
-
 * pickup-zone: yes
 * rearming: yes
 
