@@ -1,1 +1,1 @@
-![](../master/docs/Sanctuary%20Kobuleti.png)
+![sanctuary](../raw/master/docs/Sanctuary%20Kobuleti.png)
