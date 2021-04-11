@@ -7,6 +7,8 @@
 - DCS : coller dans le chat
 - Jouer la mission
 
+## difficulté
+
 la difficulté est noté de 1 à 5
 
 - 1 => pas de menaces (infanterie, vehicules avec 12.7)
