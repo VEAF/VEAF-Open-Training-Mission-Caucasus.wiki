@@ -8,15 +8,23 @@
 - DCS : coller dans le chat
 - Jouer la mission
 
-## difficulté
+## Menaces et difficulté
 
-la difficulté est noté de 1 à 5
+**Menaces **: représente le niveau de défense S/A pendant la mission
 
 - 1 => pas de menaces (infanterie, vehicules avec 12.7)
-- 2 => menaces legeres (Vehicules avec armement non guidés ex : BTR)
+- 2 => menaces légères (Vehicules avec armement non guidés ex : BTR)
 - 3 => menaces Sol/Air courte portée (ex :AAA, manpads, SA13)
 - 4 => menaces Sol/Air MERAD/SHORAD (SA6, SA8)
-- 5 => defense Sol/Air en grille (SA 10, SA11, SA8)
+- 5 => défense Sol/Air en grille (SA 10, SA11, SA8)
+
+**Difficulté **: représente la difficulté stratégique et l'organisation
+
+- 1 => simple : Chaque flight fait sa mission, pas de coordination. C'est un entrainement
+- 2 => moyen : Les flights ont un objectif commun, peu de coordination. 
+- 3 => normal : les flights ont un objectif commun, il faut se coordonner
+- 4 => avancé : un package leader est necessaire, il faut se coordonner et edudier le brief
+- 5 => mission : il faut au moins 2 packages et un mission commander. 
 
 
 # Annuaire de missions
