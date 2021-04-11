@@ -23,8 +23,8 @@ QRA possible depuis le NORD.
 
 |PACKAGE|NOM FLIGHT|MISSION|
 |--|--|--|
-| PAC01 | BLUE | SEAD-Escorte 
-| PAC01 | GREEN | SEAD-Strike 
+| PAC01 | BLUE | SEAD-Escorte (2 à 4 appareils)
+| PAC01 | GREEN | SEAD-Strike (2 appareils)
 
 ## MISSION FLOW
 
@@ -49,8 +49,13 @@ QRA possible depuis le NORD.
 
 ## MANDATORIES & LIMITATIONS
 
-Aucun
+Aeroports ouverts : 
+- Tbilisi Lochini
+- Sogalung
+- Vaziani
+- Beslan
 
+1 seul appareil par participant.
 
 ## FREQ PLAN
 
