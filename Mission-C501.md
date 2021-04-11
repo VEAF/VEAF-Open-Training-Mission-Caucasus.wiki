@@ -9,58 +9,55 @@
 
 Copier / coller dans le chat de DCS : 
 
-S'il y a 2 à 4 joueurs :
+Avant de décoller
 ```
-/air start CAP-Mozdok-1/Good/1 silent
-```
-
-S'il y a 3 à 6 joueurs  :
-```
-/air start CAP-Mozdok-1/Good/2 silent
+/alias U38TLM1300041700 -smoke, color blue
+/alias U38TLM1301041710 -infantry, side blue, size 5
+/alias U38TLM2040053930 -convoy, side red, size 7, defense 2, dest kursairme
+/alias U38TLM2738549911 -convoy, side red, size 5, defense 1, dest kursairme
 ```
 
 # briefing
 
 ## SITAC
-![FLOWC001](https://user-images.githubusercontent.com/9772437/114307168-b3822480-9ade-11eb-9a17-52de91420a37.png)
 
-QRA possible depuis le NORD.
+Les troupes de ULYSSE42 ont été touchées par des tirs d'artillerie ennemie. 
+Un convoi de véhicules contenant des menaces sol/air est en progression à 25min de leur position.
+
+Vous devez interdire la zone et permettre l'extraction des troupes puis les amener au MASH le plus proche (Kutaisi Air Base)
+
+
 
 ## ATO
 
 |PACKAGE|NOM FLIGHT|MISSION|
 |--|--|--|
-| PAC01 | BLUE | SEAD-Escorte (2 à 4 appareils)
-| PAC01 | GREEN | SEAD-Strike (2 appareils)
+| PAC01 | PERSEE-1 | Interdiction (1 à 2 avions )
+| PAC01 | PENELOPE-1 | EVASAN (1 à 2 helicos )
 
 ## MISSION FLOW
 
-- T1 : rejoin sur la zone JUPITER
-- T2 : PUSH BLUE pour SEAD sur SA6
-- T2+5min : PUSH GREEN SEAD sur SA-8
-- T3 : BLUE TARCAP sur Mozdok + GREEN STRIKE sur Mozdok
-- T4 : RTB
-
+- T1 : Scramble sur les mission pour tous
+- T2 : Chargement de Ulysse 42 (5 min au sol obligatoires)
+- T3 : Evacuation vers le MASH de KUTASI AB.
+- T4 : Fin de mission
 
 ## TARGET & OBJECTIVES
 
-![Objectives](https://user-images.githubusercontent.com/9772437/114307170-b41abb00-9ade-11eb-9268-f7cf4efc3390.jpg)
+![SITAC 501](https://user-images.githubusercontent.com/9772437/114317294-a62d6000-9b07-11eb-9cda-7143070a9fdb.png)
 
 |MOA ZONE|DMPI|Valeur|
 |--|--|--|
-|MOZDOK|Piste|Fort|
-|MOZDOK|Tour|Fort|
-|MOZDOK|depots|Faible|
-|MOZDOK|Fuel depot|Moyen|
+|MOZDOK|Convoi A19|Fort|
 
 
 ## MANDATORIES & LIMITATIONS
 
-Aeroports ouverts : 
-- Tbilisi Lochini
-- Sogalung
-- Vaziani
-- Beslan
+Aeroports ouvert : 
+- Batumi 
+
+FARP ouvert : 
+- Casimir
 
 1 seul appareil par participant.
 
@@ -68,10 +65,10 @@ Aeroports ouverts :
 
 |NOM FLIGHT|FREQ|
 |--|--|
-|BLUE|V5  120.30
-|GREEN | V8 120.60
-|PACKAGE/AWACS | U13
-|DIVERT (BESLAN) | U03
+|PENELOPE-1 | V5  
+|PERSEE-1 | V6 
+|Commune | FM 51
+
 
 
 ## WHAT IF 
