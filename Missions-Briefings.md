@@ -31,7 +31,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 |Numero|Type|Nombre d'aéronefs |menace|difficulté| durée estimée
 |--|--|--|--|--|--|
-| C001 | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo | 1h30
+| [C001](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C001) | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo | 1h30
 | C002 | CAS | 2 à 3 | xxx | oo | 1h30
 | C002 | Interdiction | 2 à 3 | xx | ooo | 1h00
 
