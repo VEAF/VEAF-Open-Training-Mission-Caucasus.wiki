@@ -69,7 +69,7 @@ Aéroports ouvert :
 FARP ouvert : 
 - Casimir
 
-HELICOS : Pour extraire les troupes, vous devez rester au moins 3 min au sol à côté du groupe.
+HELICOS : Pour extraire les troupes, vous devez rester au moins 3 min au sol à côté du groupe (le groupe ne disparaitra pas mais vous pouvez les compter comme embarqués)
 TOUS : 1 seul appareil par participant.
 
 ## FREQ PLAN
@@ -80,8 +80,6 @@ TOUS : 1 seul appareil par participant.
 |PERSEE-1 | V6 
 |Commune | FM 51
 
-
-
 ## WHAT IF 
-- Si la capacité STRIKE n'est plus disponible tout le monde passe RTB
-- Possible de divert pour refuel et rearmer sur BESLAN
+- Si tous les hélicos sont détruit : echec de mission
+- Si les helicos ne peuvent pas se poser au moins 3 min sur la zone EVAC : Echec de mission
