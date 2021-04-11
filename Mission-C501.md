@@ -7,7 +7,7 @@
 
 # parametrage 
 
-Copier / coller dans le chat de DCS : 
+Copier / coller dans le chat de DCS ligne par ligne : 
 
 Avant de décoller
 ```
