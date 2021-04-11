@@ -2,7 +2,7 @@
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-| C501 | Interdiction / Extraction | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h min
+| C501 | Interdiction / Extraction | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h 15 min
 
 
 # parametrage 
