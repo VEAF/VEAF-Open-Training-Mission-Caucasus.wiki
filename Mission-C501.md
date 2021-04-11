@@ -2,7 +2,7 @@
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-| C501 | Interdiction / Extraction | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 45min
+| C501 | Interdiction / Extraction | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h min
 
 
 # parametrage 
@@ -21,11 +21,12 @@ Avant de décoller
 
 ## SITAC
 
-Les troupes de ULYSSE42 ont été touchées par des tirs d'artillerie ennemie. 
-Un convoi de véhicules contenant des menaces sol/air est en progression à 25min de leur position.
+Les troupes de ULYSSE42 ont été touchées par des tirs d'artillerie ennemie et se sont repliés sur la zone d'EVAC de Kur Sairme (N41°54'18" E042°44'43" // 38T LM 13000 41700)
+Deux convois convois de véhicules contenant des menaces sol/air est en progression à minimum de 25min de leur position. Faîtes vite !
 
 Vous devez interdire la zone et permettre l'extraction des troupes puis les amener au MASH le plus proche (Kutaisi Air Base)
 
+![501 SITAC](https://user-images.githubusercontent.com/9772437/114318464-5baee200-9b0d-11eb-93d7-c41003734a3a.png)
 
 
 ## ATO
@@ -46,20 +47,30 @@ Vous devez interdire la zone et permettre l'extraction des troupes puis les amen
 
 ![SITAC 501](https://user-images.githubusercontent.com/9772437/114317294-a62d6000-9b07-11eb-9cda-7143070a9fdb.png)
 
-|MOA ZONE|DMPI|Valeur|
-|--|--|--|
-|MOZDOK|Convoi A19|Fort|
+### AVION EN STRIKE : 
 
+Vous devez interdire le village  et engager tout groupe de déplaçant vers le sud sur l'axe 18
+Le village à protéger est Kur Sairme jusqu'à l'extraction par PENELOPE-1
+
+Optionnel : search & destroy des deux convois. 
+
+
+### HELICOS EN EVASAN
+
+![501 TARGET EVAC](https://user-images.githubusercontent.com/9772437/114319045-104a0300-9b10-11eb-85b7-387aa6729d52.png)
+ETAPE 1 : Vous devez extraire les troupes de ULYSSE 42 sur Kur Sairme (fumée bleue possible s'ils ne sont pas trop bléssés)
+ETAPE 2 : Puis vous devez les amenez en urgence sur le MASH de Kutasi Air Base (477 Khz)
 
 ## MANDATORIES & LIMITATIONS
 
-Aeroports ouvert : 
+Aéroports ouvert : 
 - Batumi 
 
 FARP ouvert : 
 - Casimir
 
-1 seul appareil par participant.
+HELICOS : Pour extraire les troupes, vous devez rester au moins 3 min au sol à côté du groupe.
+TOUS : 1 seul appareil par participant.
 
 ## FREQ PLAN
 
