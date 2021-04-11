@@ -29,21 +29,21 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 ## mission voilures fixes
 
-|Numero|Type|Nombre d'aéronefs |menace|difficulté|
-|--|--|--|--|--|
-| C001 | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo
-| C002 | CAS | 2 à 3 | xxx | oo
-| C002 | Interdiction | 2 à 3 | xx | ooo
+|Numero|Type|Nombre d'aéronefs |menace|difficulté| durée estimée
+|--|--|--|--|--|--|
+| C001 | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo | 1h30
+| C002 | CAS | 2 à 3 | xxx | oo | 1h30
+| C002 | Interdiction | 2 à 3 | xx | ooo | 1h00
 
 ## missions voilures tournantes
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|
-|--|--|--|--|--|
-| C101 | Search and destroy |1 à 2 | x | o
-| C102 | Projection de troupes |2 à 3 | x | oo
-| C103 | SAR (Search & rescue) |1 à 4 | xx | ooo
+|--|--|--|--|--|--|
+| C101 | Search and destroy |1 à 2 | x | o | 1h00
+| C102 | Projection de troupes |2 à 3 | x | oo | 1h20
+| C103 | SAR (Search & rescue) |1 à 4 | xx | ooo | 1h00
 
 ## mission mixtes (JAAT)
-|Numero|Type|Nombre d’aéronefs |menace|difficulté|
-|--|--|--|--|--|
-| C501 | mission | | xxx | ooooo
+|Numero|Type|Nombre d’aéronefs |menace|difficulté| durée estimée
+|--|--|--|--|--|--|
+| C501 | mission | | xxx | ooooo | 2h30
