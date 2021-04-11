@@ -26,7 +26,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 # Annuaire de missions
 
-## mission Avions
+## mission voilures fixes
 
 |Numero|Type|Nombre de joueurs|menace|difficulté|
 |--|--|--|--|--|
