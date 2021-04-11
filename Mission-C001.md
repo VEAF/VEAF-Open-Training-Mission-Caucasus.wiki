@@ -8,8 +8,15 @@
 # parametrage 
 
 Copier / coller dans le chat de DCS : 
+
+S'il y a 4 joueurs
 ```
-Aucun parametrage
+/air start CAP-Mozdok-1/Good/1 silent
+```
+
+S'il y a 6 joueurs  ;
+```
+/air start CAP-Mozdok-1/Good/2 silent
 ```
 
 # briefing
