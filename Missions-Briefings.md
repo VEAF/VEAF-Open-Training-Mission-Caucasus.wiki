@@ -1,6 +1,7 @@
 # fonctionnement 
 
-## mettre en place 
+## Comment mettre en place dans l'opentraining ?
+
 - WIKI : Copier le text de parametrage)
 - DCS : coller dans le chat
 - Jouer la mission
