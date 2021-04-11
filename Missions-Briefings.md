@@ -13,7 +13,7 @@ Menaces : représente le niveau de défense S/A pendant la mission
 - 2 => menaces légères (Vehicules avec armement non guidés ex : BTR)
 - 3 => menaces Sol/Air courte portée (ex :AAA, manpads, SA13)
 - 4 => menaces Sol/Air MERAD/SHORAD (SA6, SA8)
-- 5 => défense Sol/Air en grille (SA 10, SA11, SA8)
+- 5 => défense Sol/Air Complète (SA 10, SA11, SA8)
 
 Difficulté  : représente la difficulté stratégique et l'organisation
 
@@ -28,12 +28,12 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 ## mission Avions
 
-|Numero|Type|Nombre de joueurs|difficulté|
-|--|--|--|--|
-| 001 | SEAD STRIKE ESCORTE | 4 à 6 | xxx
+|Numero|Type|Nombre de joueurs|menace|difficulté|
+|--|--|--|--|--|
+| 001 | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo
 
 ## missions voilures tournantes
 
-|Numero|Type|Nombre de joueurs|difficulté|
-|--|--|--|--|
-| 002 | Helico : Search and destroy |1 à 2 | x
+|Numero|Type|Nombre de joueurs|menace|difficulté|
+|--|--|--|--|--|
+| 002 | Helico : Search and destroy |1 à 2 | x | o
