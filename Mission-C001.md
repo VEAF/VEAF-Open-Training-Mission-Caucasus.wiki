@@ -15,6 +15,8 @@ Aucun parametrage
 # briefing
 
 ## SITAC
+![FLOWC001](https://user-images.githubusercontent.com/9772437/114307168-b3822480-9ade-11eb-9a17-52de91420a37.png)
+
 
 ## ATO
 
@@ -25,7 +27,7 @@ Aucun parametrage
 
 ## MISSION FLOW
 
-- T1 : rejoin sur pt JOIN
+- T1 : rejoin sur la zone JUPITER
 - T2 : PUSH BLUE pour SEAD sur SA6
 - T2+5min : PUSH GREEN SEAD sur SA-8
 - T3 : BLUE TARCAP sur Mozdok + GREEN STRIKE sur Mozdok
@@ -33,6 +35,15 @@ Aucun parametrage
 
 
 ## TARGET & OBJECTIVES
+
+![Objectives](https://user-images.githubusercontent.com/9772437/114307170-b41abb00-9ade-11eb-9268-f7cf4efc3390.jpg)
+
+|MOA ZONE|DMPI|Valeur|
+|--|--|--|
+|MOZDOK|Piste|Fort|
+|MOZDOK|Tour|Fort|
+|MOZDOK|depots|Faible|
+|MOZDOK|Fuel depot|Moyen|
 
 
 ## MANDATORIES & LIMITATIONS
