@@ -28,12 +28,16 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 ## mission voilures fixes
 
-|Numero|Type|Nombre de joueurs|menace|difficulté|
+|Numero|Type|Nombre d'aéronefs |menace|difficulté|
 |--|--|--|--|--|
 | 001 | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo
+| 002 | CAS | 2 à 3 | xxx | oo
+| 002 | Interdiction | 2 à 3 | xx | ooo
 
 ## missions voilures tournantes
 
-|Numero|Type|Nombre de joueurs|menace|difficulté|
+|Numero|Type|Nombre d’aéronefs |menace|difficulté|
 |--|--|--|--|--|
-| 002 | Helico : Search and destroy |1 à 2 | x | o
+| 101 | Search and destroy |1 à 2 | x | o
+| 102 | Projection de troupes |2 à 3 | x | oo
+| 103 | SAR (Search & rescue) |1 à 4 | xx | ooo
