@@ -17,6 +17,7 @@ Aucun parametrage
 ## SITAC
 ![FLOWC001](https://user-images.githubusercontent.com/9772437/114307168-b3822480-9ade-11eb-9a17-52de91420a37.png)
 
+QRA possible depuis le NORD.
 
 ## ATO
 
@@ -48,7 +49,10 @@ Aucun parametrage
 
 ## MANDATORIES & LIMITATIONS
 
-# FREQ PLAN
+Aucun
+
+
+## FREQ PLAN
 
 |NOM FLIGHT|FREQ|
 |--|--|
