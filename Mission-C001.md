@@ -22,9 +22,17 @@ S'il y a 3 à 6 joueurs  :
 # briefing
 
 ## SITAC
+L'objectif de cette mission est de neutraliser les capacités de projection ennemies depuis Mozdok.
+
+Pour cela 2 flights ont pour objectif de neutraliser les pistes et installations de Mozdok.
+
+La zone est Couverte par des 1 MERAD (SA-6) et 2 SHORAD (SA-8)
+
+Une QRA ennemie est disponible depuis le NORD à environ 20min de la MOA. 
+
 ![FLOWC001](https://user-images.githubusercontent.com/9772437/114307168-b3822480-9ade-11eb-9a17-52de91420a37.png)
 
-QRA possible depuis le NORD.
+
 
 ## ATO
 
