@@ -2,8 +2,8 @@
 
 ## Comment mettre en place dans l'opentraining ?
 
-- WIKI : Cliquer sur ne numero de la mission (lien bleu)
-- WIKI : Copier le text de parametrage s'il exite
+- WIKI : Cliquer sur ne numéro de la mission (lien bleu)
+- WIKI : Copier le texte de paramétrage s'il existe
 - DCS : coller dans le chat
 - Jouer la mission
 
