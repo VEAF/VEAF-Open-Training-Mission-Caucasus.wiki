@@ -47,4 +47,4 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 ## mission mixtes (JAAT)
 |Numero|Type|Nombre d’aéronefs |menace|difficulté| durée estimée
 |--|--|--|--|--|--|
-| C501 | mission | | xxx | ooooo | 2h30
+| [C501](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C501) | Interdiction / Extraction | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 45min
