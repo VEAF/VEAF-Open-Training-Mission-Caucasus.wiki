@@ -24,7 +24,9 @@ Avant de décoller
 Les troupes de ULYSSE42 ont été touchées par des tirs d'artillerie ennemie et se sont repliés sur la zone d'EVAC de Kur Sairme (N41°54'18" E042°44'43" // 38T LM 13000 41700)
 Deux convois convois de véhicules contenant des menaces sol/air est en progression à minimum de 25min de leur position. Faîtes vite !
 
-Vous devez interdire la zone et permettre l'extraction des troupes puis les amener au MASH le plus proche (Kutaisi Air Base)
+Vous devez interdire la zone et permettre l'extraction des troupes puis les amener au MASH le plus proche (Kutaisi Air Base).
+
+Vous avez au maximum 2h pour cette mission sinon les troupes seront considérées comme DCD.
 
 ![501 SITAC](https://user-images.githubusercontent.com/9772437/114318464-5baee200-9b0d-11eb-93d7-c41003734a3a.png)
 
@@ -47,20 +49,20 @@ Vous devez interdire la zone et permettre l'extraction des troupes puis les amen
 
 ![SITAC 501](https://user-images.githubusercontent.com/9772437/114317294-a62d6000-9b07-11eb-9cda-7143070a9fdb.png)
 
-### AVION EN STRIKE : 
+### AVIONS EN STRIKE : 
 
-Vous devez interdire le village  et engager tout groupe de déplaçant vers le sud sur l'axe 18
-Le village à protéger est Kur Sairme jusqu'à l'extraction par PENELOPE-1
+- Vous devez interdire le village  et engager tout groupe de déplaçant vers le sud sur l'axe 18.
+- Le village de Kur Sairme doit être protégé jusqu'à l'extraction par PENELOPE-1.
 
-Optionnel : search & destroy des deux convois. 
+- Optionnel : search & destroy des deux convois. 
 
 
 ### HELICOS EN EVASAN
 
 ![501 TARGET EVAC](https://user-images.githubusercontent.com/9772437/114319045-104a0300-9b10-11eb-85b7-387aa6729d52.png)
 
-ETAPE 1 : Vous devez extraire les troupes de ULYSSE 42 sur Kur Sairme (fumée bleue possible s'ils ne sont pas trop bléssés)
-ETAPE 2 : Puis vous devez les amenez en urgence sur le MASH de Kutasi Air Base (477 Khz)
+- ETAPE 1 : Vous devez extraire les troupes de ULYSSE 42 sur Kur Sairme (fumée bleue possible s'ils ne sont pas trop bléssés)
+- ETAPE 2 : Puis vous devez les amenez en urgence sur le MASH de Kutasi Air Base (477 Khz)
 
 ## MANDATORIES & LIMITATIONS
 
@@ -71,6 +73,7 @@ FARP ouvert :
 - Casimir
 
 HELICOS : Pour extraire les troupes, vous devez rester au moins 3 min au sol à côté du groupe (le groupe ne disparaitra pas mais vous pouvez les compter comme embarqués)
+
 TOUS : 1 seul appareil par participant.
 
 ## FREQ PLAN
