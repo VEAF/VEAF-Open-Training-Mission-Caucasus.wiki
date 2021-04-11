@@ -9,12 +9,12 @@
 
 Copier / coller dans le chat de DCS : 
 
-S'il y a 4 joueurs
+S'il y a 2 à 4 joueurs :
 ```
 /air start CAP-Mozdok-1/Good/1 silent
 ```
 
-S'il y a 6 joueurs  ;
+S'il y a 3 à 6 joueurs  :
 ```
 /air start CAP-Mozdok-1/Good/2 silent
 ```
