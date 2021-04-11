@@ -1,6 +1,3 @@
-# Principe
-
-
 # fonctionnement 
 
 ## mettre en place 
@@ -10,7 +7,7 @@
 
 ## Menaces et difficulté
 
-**Menaces **: représente le niveau de défense S/A pendant la mission
+Menaces : représente le niveau de défense S/A pendant la mission
 
 - 1 => pas de menaces (infanterie, vehicules avec 12.7)
 - 2 => menaces légères (Vehicules avec armement non guidés ex : BTR)
@@ -18,7 +15,7 @@
 - 4 => menaces Sol/Air MERAD/SHORAD (SA6, SA8)
 - 5 => défense Sol/Air en grille (SA 10, SA11, SA8)
 
-**Difficulté **: représente la difficulté stratégique et l'organisation
+Difficulté  : représente la difficulté stratégique et l'organisation
 
 - 1 => simple : Chaque flight fait sa mission, pas de coordination. C'est un entrainement
 - 2 => moyen : Les flights ont un objectif commun, peu de coordination. 
