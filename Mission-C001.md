@@ -18,13 +18,17 @@ Aucun parametrage
 
 ## ATO
 
+|PACKAGE|NOM FLIGHT|MISSION|
+|--|--|--|
+| PAC01 | BLUE | SEAD-Escorte 
+| PAC01 | GREEN | SEAD-Strike 
+
 ## MISSION FLOW
+
 
 ## TARGET & OBJECTIVES
 
+## MANDATORIES & LIMITATIONS
+
 ## WHAT IF 
-
-## LIMITATIONS
-
-
 
