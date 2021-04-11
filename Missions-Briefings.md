@@ -42,3 +42,5 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 | 101 | Search and destroy |1 à 2 | x | o
 | 102 | Projection de troupes |2 à 3 | x | oo
 | 103 | SAR (Search & rescue) |1 à 4 | xx | ooo
+
+## mission mixtes (JAAT)
