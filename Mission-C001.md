@@ -25,12 +25,11 @@ Aucun parametrage
 
 ## MISSION FLOW
 
-T1 : rejoin sur pt JOIN
-T2 : PUSH BLUE pour SEAD sur SA6
-T2+5min : PUSH GREEN SEAD sur SA-8
-T3 : BLUE TARCAP sur Mozdok
-     GREEN STRIKE sur Mozdok
-T4 : RTB
+- T1 : rejoin sur pt JOIN
+- T2 : PUSH BLUE pour SEAD sur SA6
+- T2+5min : PUSH GREEN SEAD sur SA-8
+- T3 : BLUE TARCAP sur Mozdok + GREEN STRIKE sur Mozdok
+- T4 : RTB
 
 
 ## TARGET & OBJECTIVES
@@ -41,7 +40,7 @@ T4 : RTB
 # FREQ PLAN
 
 |NOM FLIGHT|FREQ|
-|--||--|
+|--|--|
 |BLUE|V5  120.30
 |GREEN | V8 120.60
 |PACKAGE/AWACS | U13
