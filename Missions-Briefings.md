@@ -9,11 +9,11 @@
 
 la difficulté est noté de 1 à 5
 
-1 => pas de menaces (infanterie, vehicules avec 12.7)
-2 => menaces legeres (Vehicules avec armement non guidés ex : BTR)
-3 => menaces Sol/Air courte portée (ex :AAA, manpads, SA13)
-4 => menaces Sol/Air MERAD/SHORAD (SA6, SA8)
-5 => defense Sol/Air en grille (SA 10, SA11, SA8)
+- 1 => pas de menaces (infanterie, vehicules avec 12.7)
+- 2 => menaces legeres (Vehicules avec armement non guidés ex : BTR)
+- 3 => menaces Sol/Air courte portée (ex :AAA, manpads, SA13)
+- 4 => menaces Sol/Air MERAD/SHORAD (SA6, SA8)
+- 5 => defense Sol/Air en grille (SA 10, SA11, SA8)
 
 
 # Annuaire de missions
