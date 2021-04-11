@@ -82,5 +82,9 @@ TOUS : 1 seul appareil par participant.
 |Commune | FM 51
 
 ## WHAT IF 
-- Si tous les hélicos sont détruit : echec de mission
-- Si les helicos ne peuvent pas se poser au moins 3 min sur la zone EVAC : Echec de mission
+
+Echec de mission si : 
+- tous les hélicos sont détruits
+- les helicos ne peuvent pas se poser au moins 3 min sur la zone EVAC
+- 2h00 aprés le debut de mission, les blessés sont considérés comme morts.
+
