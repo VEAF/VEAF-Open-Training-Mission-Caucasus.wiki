@@ -25,25 +25,25 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 - 5 => mission : il faut au moins 2 packages et un mission commander. 
 
 
-# Annuaire de missions
+# Annuaire des missions sur l'OT Caucase
 
 ## mission voilures fixes
 
 |Numero|Type|Nombre d'aéronefs |menace|difficulté|
 |--|--|--|--|--|
-| 001 | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo
-| 002 | CAS | 2 à 3 | xxx | oo
-| 002 | Interdiction | 2 à 3 | xx | ooo
+| C001 | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo
+| C002 | CAS | 2 à 3 | xxx | oo
+| C002 | Interdiction | 2 à 3 | xx | ooo
 
 ## missions voilures tournantes
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|
 |--|--|--|--|--|
-| 101 | Search and destroy |1 à 2 | x | o
-| 102 | Projection de troupes |2 à 3 | x | oo
-| 103 | SAR (Search & rescue) |1 à 4 | xx | ooo
+| C101 | Search and destroy |1 à 2 | x | o
+| C102 | Projection de troupes |2 à 3 | x | oo
+| C103 | SAR (Search & rescue) |1 à 4 | xx | ooo
 
 ## mission mixtes (JAAT)
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|
 |--|--|--|--|--|
-| 501 | mission | | xxx | ooooo
+| C501 | mission | | xxx | ooooo
