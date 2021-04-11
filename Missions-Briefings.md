@@ -44,3 +44,6 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 | 103 | SAR (Search & rescue) |1 à 4 | xx | ooo
 
 ## mission mixtes (JAAT)
+|Numero|Type|Nombre d’aéronefs |menace|difficulté|
+|--|--|--|--|--|
+| 501 | mission | | xxx | ooooo
