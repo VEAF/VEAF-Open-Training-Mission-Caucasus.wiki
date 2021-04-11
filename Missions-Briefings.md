@@ -28,7 +28,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 # Annuaire des missions sur l'OT Caucase
 
-## mission voilures fixes
+## missions voilures fixes 
 
 |Numero|Type|Nombre d'aéronefs |menace|difficulté| durée estimée
 |--|--|--|--|--|--|
