@@ -37,7 +37,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 ## missions voilures tournantes
 
-|Numero|Type|Nombre d’aéronefs |menace|difficulté|
+|Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
 | C101 | Search and destroy |1 à 2 | x | o | 1h00
 | C102 | Projection de troupes |2 à 3 | x | oo | 1h20
