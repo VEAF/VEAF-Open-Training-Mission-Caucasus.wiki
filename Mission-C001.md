@@ -9,6 +9,7 @@
 
 Copier / coller dans le chat de DCS : 
 ```
+Aucun parametrage
 ```
 
 # briefing
