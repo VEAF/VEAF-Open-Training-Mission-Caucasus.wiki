@@ -60,7 +60,7 @@ NEPTUNE sera en attente de vos ordres pour arrêter / continuer (via F10 / Combi
 | W1 | U37TEJ78702220 | Infanterie | Entre 2 hameaux, sur une colline côté Ouest de la rivière |
 | W2 | U37TEJ81432718 | Infanterie, Blindés légers | à l'entrée des Gorges |
 | W3 | U37TEJ84873017 | Infanterie, Blindés légers | Premier pont |
-| W4 | U37TEJ87673163 | Infanterie, Blindés lourds | Deuxième pont |
+| W4 | U37TEJ87673163 | Infanterie, Blindés lourds, Manpads | Deuxième pont |
 | W5 | U37TEJ90003260 | Infanterie, Blindés lourds, Manpads | Avant l'entrée de la dernière forêt avant le FARP |
 
 ## ATO
