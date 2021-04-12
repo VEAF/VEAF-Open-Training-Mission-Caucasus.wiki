@@ -5,6 +5,7 @@
 * [briefing](#briefing)
   * [SITAC](#SITAC)
   * [ATO](#ATO)
+  * [FREQ PLAN](#FREQ PLAN)
 
 
 # recapitulatif
@@ -46,10 +47,10 @@ Aides possibles (pour training):
 
 ## SITAC
 
-Un convoi de logistique (NEPTUNE) au départ de Sochi doit approvisionner le FARP KRASNAYA EJ93. 
+Un convoi de logistique (NEPTUNE) au départ de [Sochi](Sochi) doit approvisionner le [FARP KRASNAYA EJ93](FARP-Krasnaya). 
 Les troupes au sol ne sont pas disponibles pour escorter ce convoi, et les éclaireurs ont repéré plusieurs groupes le long de la route.
 
-Vous devez escorter NEPTUNE de Sochi jusqu'au FARP KRASNAYA EJ93.
+Vous devez escorter NEPTUNE de [Sochi](Sochi) jusqu'au [FARP KRASNAYA EJ93](FARP-Krasnaya).
 NEPTUNE sera en attente de vos ordres pour arrêter / continuer (via F10 / Combined Arms).
 
 ![502 SITAC](https://user-images.githubusercontent.com/10455897/114431000-4c886c80-9bbf-11eb-898d-80712de7466f.png)
@@ -82,11 +83,11 @@ NEPTUNE sera en attente de vos ordres pour arrêter / continuer (via F10 / Combi
 
 ![SITAC 501](https://user-images.githubusercontent.com/9772437/114317294-a62d6000-9b07-11eb-9cda-7143070a9fdb.png)
 
-### AVIONS EN STRIKE : 
+### AVIONS EN CAS: 
 
 ** à compléter **
 
-### HELICOS EN EVASAN
+### HELICOS EN CAS
 
 ** à compléter **
 
@@ -104,9 +105,9 @@ FARP ouvert :
 
 |NOM FLIGHT|FREQ|
 |--|--|
-|PENELOPE-1 | V5  
-|PERSEE-1 | V6 
-|Commune | FM 51
+|ARCHER | V002  
+|BLADE | V10
+|Commune | F31
 
 ## WHAT IF 
 
