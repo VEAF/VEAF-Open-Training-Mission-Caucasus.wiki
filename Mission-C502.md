@@ -28,11 +28,12 @@ Copier / coller dans le chat de DCS ligne par ligne :
 
 Avant de décoller
 ```
-/alias U37TEJ78702220 -infantry, multiplier 2, side red
-/alias U37TEJ81432718 -infantry, side red
-/alias U37TEJ84873017 -infantry, side red
-/alias U37TEJ87673163 -infantry, side red
-/alias U37TEJ90303278 -infantry, side red
+/alias U37TEJ78702220 -infantry, armor 0, defense 0, multiplier 3, side red
+/alias U37TEJ81432718 -infantry, defense 0, multiplier 3, side red
+/alias U37TEJ84873017 -infantry, defense 0, multiplier 3, side red
+/alias U37TEJ87673163 -infantry, defense 1, armor 2, multiplier 2, side red
+/alias U37TEJ90003260 -armor, defense 1, side red
+/alias U37TEJ90003260 -infantry, side red
 /alias U37TEJ74911126 -convoy, side blue, armor 0, defense 0, dest FARP KRASNAYA EJ93
 ```
 
@@ -42,9 +43,8 @@ Aides possibles (pour training):
 /alias U37TEJ81432718 -smoke, color red
 /alias U37TEJ84873017 -smoke, color red
 /alias U37TEJ87673163 -smoke, color red
-/alias U37TEJ90303278 -smoke, color red
+/alias U37TEJ90003260 -smoke, color red
 ```
-
 
 # briefing
 
@@ -60,11 +60,11 @@ NEPTUNE sera en attente de vos ordres pour arrêter / continuer (via F10 / Combi
 
 | Waypoint | Coordonnées | Menaces | Description |
 |----|----------------|--|--|
-| W1 | U37TEJ78702220 | Infanterie, Blindés légers | Entre 2 hameaux, sur une colline côté Ouest de la rivière |
-| W2 | U37TEJ84873017 | Infanterie, Blindés légers | à l'entrée des Gorges |
-| W3 | U37TEJ87673163 | Infanterie, Blindés légers | Premier pont |
-| W4 | U37TEJ90303278 | Infanterie, Blindés lourds | Deuxième pont |
-| W5 | U37TEJ74911126 | Infanterie, Blindés lourds, Manpads | Avant l'entrée de la dernière forêt avant le FARP |
+| W1 | U37TEJ78702220 | Infanterie | Entre 2 hameaux, sur une colline côté Ouest de la rivière |
+| W2 | U37TEJ81432718 | Infanterie, Blindés légers | à l'entrée des Gorges |
+| W3 | U37TEJ84873017 | Infanterie, Blindés légers | Premier pont |
+| W4 | U37TEJ87673163 | Infanterie, Blindés lourds | Deuxième pont |
+| W5 | U37TEJ90003260 | Infanterie, Blindés lourds, Manpads | Avant l'entrée de la dernière forêt avant le FARP |
 
 ## ATO
 
