@@ -17,7 +17,7 @@
 |--|--|--|--|--|--|
 | C502 | Escorte / CAS | 1 à 4 Strike + 1 à 4 Helicoptères | xxx | oo | 1h 30 min
 
-
+![image](https://user-images.githubusercontent.com/10455897/114435356-5c567f80-9bc4-11eb-9249-e5e2f109a118.png)
 
 # parametrage (mission maker)
 
