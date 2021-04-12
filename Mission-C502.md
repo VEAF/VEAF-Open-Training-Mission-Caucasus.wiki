@@ -52,7 +52,7 @@ Les troupes au sol ne sont pas disponibles pour escorter ce convoi, et les écla
 Vous devez escorter NEPTUNE de Sochi jusqu'au FARP KRASNAYA EJ93.
 NEPTUNE sera en attente de vos ordres pour arrêter / continuer (via F10 / Combined Arms).
 
-![502 SITAC](https://user-images.githubusercontent.com/9772437/114318464-5baee200-9b0d-11eb-93d7-c41003734a3a.png)
+![502 SITAC](https://user-images.githubusercontent.com/10455897/114431000-4c886c80-9bbf-11eb-898d-80712de7466f.png)
 
 | Waypoint | Coordonnées | Menaces | Description |
 |----|----------------|--|--|
