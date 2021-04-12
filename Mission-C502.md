@@ -13,13 +13,10 @@
 
 # recapitulatif
 
-** à compléter **
-
-briefing en cours
-
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-| C502 | Escorte / CAS | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h 15 min
+| C502 | Escorte / CAS | 1 à 4 Strike + 1 à 4 Helicoptères | xxx | oo | 1h 30 min
+
 
 
 # parametrage (mission maker)
