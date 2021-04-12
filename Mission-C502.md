@@ -68,7 +68,7 @@ NEPTUNE sera en attente de vos ordres pour arrêter / continuer (via F10 / Combi
 |PACKAGE|NOM FLIGHT|MISSION|
 |--|--|--|
 | PAC01 | ARCHER | CAS (1 à 4 A-10C II)
-| PAC01 | BLADE  | EVASAN (1 à 4 UH-1H )
+| PAC01 | BLADE  | CAS (1 à 4 UH-1H)
 
 ## MISSION FLOW
 
@@ -101,7 +101,7 @@ FARP ouvert :
 
 |NOM FLIGHT|FREQ|
 |--|--|
-|ARCHER | V002  
+|ARCHER | V02  
 |BLADE | V10
 |Commune | F31
 
