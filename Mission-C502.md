@@ -5,8 +5,11 @@
 * [briefing](#briefing)
   * [SITAC](#SITAC)
   * [ATO](#ATO)
-  * [FREQ PLAN](#FREQ%20PLAN)
-
+    * [Avions en CAS](avions-en-cas)
+    * [Hélicos en CAS](helicos-en-cas)
+  * [Réstrictions et limitations](mandatories--limitations)
+  * [FREQ PLAN](#freq-plan)
+  * [WHAT IF](#what-if)
 
 # recapitulatif
 
@@ -79,11 +82,9 @@ NEPTUNE sera en attente de vos ordres pour arrêter / continuer (via F10 / Combi
 
 ## TARGET & OBJECTIVES
 
-** à compléter **
+Escorter le convoi logistique NEPTUNE en lui ouvrant la route (en libérant tous les points W1 à W5, voir [SITAC](#SITAC)
 
-![SITAC 501](https://user-images.githubusercontent.com/9772437/114317294-a62d6000-9b07-11eb-9cda-7143070a9fdb.png)
-
-### AVIONS EN CAS: 
+### AVIONS EN CAS
 
 ** à compléter **
 
@@ -101,8 +102,6 @@ FARP ouvert :
 
 ## FREQ PLAN
 
-** à compléter **
-
 |NOM FLIGHT|FREQ|
 |--|--|
 |ARCHER | V002  
@@ -111,10 +110,6 @@ FARP ouvert :
 
 ## WHAT IF 
 
-** à compléter **
-
 Echec de mission si : 
-- tous les hélicos sont détruits
-- les helicos ne peuvent pas se poser au moins 3 min sur la zone EVAC
-- 2h00 aprés le debut de mission, les blessés sont considérés comme morts.
-
+- Le convoi NEPTUNE n'atteint pas le [FARP KRASNAYA EJ93](FARP-Krasnaya)
+- 2h00 aprés le debut de mission si NEPTUNE n'a pas atteint [FARP KRASNAYA EJ93](FARP-Krasnaya)
