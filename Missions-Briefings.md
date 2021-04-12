@@ -12,7 +12,7 @@
 Menaces : représente le niveau de défense S/A pendant la mission
 
 - 1 => pas de menaces (infanterie, vehicules avec 12.7)
-- 2 => menaces légères (Vehicules avec armement non guidés ex : BTR)
+- 2 => menaces légères (Vehicules avec armement non guidés ex : BMP, T80, LAV)
 - 3 => menaces Sol/Air courte portée (ex :AAA, manpads, SA13)
 - 4 => menaces Sol/Air MERAD/SHORAD (SA6, SA8)
 - 5 => défense Sol/Air Complète (SA 10, SA11, SA8)
