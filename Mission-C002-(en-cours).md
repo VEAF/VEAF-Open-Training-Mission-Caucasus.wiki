@@ -2,7 +2,7 @@
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-C003| 	CAS |	2 à 3 |	xxx 	|oo 	|1h30
+C002| 	CAS |	2 à 3 |	xxx 	|oo 	|1h30
 
 
 # parametrage 
