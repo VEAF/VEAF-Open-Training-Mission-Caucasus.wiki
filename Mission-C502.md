@@ -74,7 +74,7 @@ NEPTUNE sera en attente de vos ordres pour arrêter / continuer (via F10 / Combi
 
 - T1 : Scramble pour les flights + démarrage NEPTUNE
 - T2 : Recherche de cible et nettoyage des checkpoints (W1 à W5)
-- T3 : Posé des hélicos sur [FARP Krasnaya](FARP Krasnaya) et RTB à [Sochi](Sochi) pour les avions
+- T3 : Posé des hélicos sur [FARP Krasnaya](FARP-Krasnaya) et RTB à [Sochi](Sochi) pour les avions
 - T4 : Fin de mission
 
 ## TARGET & OBJECTIVES
