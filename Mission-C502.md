@@ -1,3 +1,12 @@
+# sommaire
+
+* [récapitulatif](#recapitulatif)
+* [paramétrage](#parametrage )
+* [briefing](#briefing)
+  * [SITAC](#SITAC)
+  * [ATO](#ATO)
+
+
 # recapitulatif
 
 ** à compléter **
@@ -9,7 +18,7 @@ briefing en cours
 | C502 | Escorte / CAS | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h 15 min
 
 
-# parametrage 
+# parametrage (mission maker)
 
 Copier / coller dans le chat de DCS ligne par ligne : 
 
@@ -43,24 +52,28 @@ Les troupes au sol ne sont pas disponibles pour escorter ce convoi, et les écla
 Vous devez escorter NEPTUNE de Sochi jusqu'au FARP KRASNAYA EJ93.
 NEPTUNE sera en attente de vos ordres pour arrêter / continuer (via F10 / Combined Arms).
 
-
 ![502 SITAC](https://user-images.githubusercontent.com/9772437/114318464-5baee200-9b0d-11eb-93d7-c41003734a3a.png)
 
+| Waypoint | Coordonnées | Menaces | Description |
+|----|----------------|--|--|
+| W1 | U37TEJ78702220 | Infanterie, Blindés légers | Entre 2 hameaux, sur une colline côté Ouest de la rivière |
+| W2 | U37TEJ84873017 | Infanterie, Blindés légers | à l'entrée des Gorges |
+| W3 | U37TEJ87673163 | Infanterie, Blindés légers | Premier pont |
+| W4 | U37TEJ90303278 | Infanterie, Blindés lourds | Deuxième pont |
+| W5 | U37TEJ74911126 | Infanterie, Blindés lourds, Manpads | Avant l'entrée de la dernière forêt avant le FARP |
 
 ## ATO
 
 |PACKAGE|NOM FLIGHT|MISSION|
 |--|--|--|
-| PAC01 | ARCHER | CAS (1 à 2 A-10C II)
-| PAC01 | PENELOPE-1 | EVASAN (1 à 2 helicos )
+| PAC01 | ARCHER | CAS (1 à 4 A-10C II)
+| PAC01 | BLADE  | EVASAN (1 à 4 UH-1H )
 
 ## MISSION FLOW
 
-** à compléter **
-
-- T1 : Scramble sur les mission pour tous
-- T2 : Chargement de Ulysse 42 (5 min au sol obligatoires)
-- T3 : Evacuation vers le MASH de KUTASI AB.
+- T1 : Scramble pour les flights + démarrage NEPTUNE
+- T2 : Recherche de cible et nettoyage des checkpoints (W1 à W5)
+- T3 : Posé des hélicos sur [FARP Krasnaya](FARP Krasnaya) et RTB à [Sochi](Sochi) pour les avions
 - T4 : Fin de mission
 
 ## TARGET & OBJECTIVES
