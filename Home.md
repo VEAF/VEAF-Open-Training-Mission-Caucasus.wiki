@@ -7,6 +7,7 @@ VEAF OpenTraining Caucasus is an open mission to practice aicraft training in th
 ## Blue Missions
 
 * [FREQ Plan](blue-freq-plan)
+* [Missions avec briefing](Missions-Briefings)
 
 ### Missions (A/A)
 
