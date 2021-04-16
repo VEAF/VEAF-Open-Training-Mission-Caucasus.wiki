@@ -34,7 +34,7 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 |--|--|--|--|--|--|
 | [C001](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C001) | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo | 1h30
 | [C002](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C002) | CAS | 2 à 3 | xxx | oo | 1h30
-| [C003 - en édition](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C003) | DEEP STRIKE |	2 |	xxxx 	|ooooo 	|1h00
+| [C003 - en édition](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C003) | DEEP STRIKE |	2 |	xxxx 	|oooo 	|1h00
 
 ## missions voilures tournantes
 
