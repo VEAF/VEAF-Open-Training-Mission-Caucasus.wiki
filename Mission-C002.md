@@ -25,7 +25,7 @@ Avant le takeoff :
 /alias U38TLM3342089320 -transport, side red, size 10, defense 0, spacing 0.5
 ```
 
-Factultatid avant le takeoff (plus de defenses) : 
+Factultatif avant le takeoff (plus de defenses) : 
 ```
 /alias U38TLM3314088860 -zu23, side red, radius 1000
 /alias U38TLM3314088860 -zu23, side red, radius 1000
