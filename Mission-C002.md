@@ -87,8 +87,8 @@ Probabilité des défenses S/A :
 ## MANDATORIES & LIMITATIONS
 
 Armement : 
-- Il est interdit d'utiliser un TGP ou un Radar Sol pour cette mission
-- 1 seul TGP par flight au maximum (recommandé aucun TGV, attaques au visuel)
+- Il est interdit d'utiliser un Radar Sol pour cette mission
+- 1 seul TGP par flight au maximum (recommandé aucun TGP et ne faire que des attaques au visuel)
 
 Aéroports ouverts : 
 - Aucune restriction
