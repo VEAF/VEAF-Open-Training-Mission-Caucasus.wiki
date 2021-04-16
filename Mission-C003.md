@@ -2,7 +2,7 @@
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-C003| DEEP STRIKE |	2 |	xxxx 	|ooooo 	|1h00
+C003| DEEP STRIKE |	1 à 4 |	xxxx 	|oooo 	|1h00
 
 
 # parametrage 
@@ -16,7 +16,7 @@ Avant le début de la mission :
 
 Avant le takeoff : 
 ```
-
+                                                                                                                                                                                                                                                                            
 ```
 
 
@@ -24,16 +24,16 @@ Avant le takeoff :
 
 ## SITAC
 
-Une partie du systeme IADS ennemi vient de passer en mode maintenance. Nous avons une fenêtre de 40 min pour aller taper une usine d'armement dans en plein territoire hostile et repartir de la zone.
+Une partie du systeme IADS ennemi vient de passer en mode maintenance. Nous avons une fenêtre de 40 min pour aller frapper une usine d'armement dans en plein territoire hostile et repartir de la zone.
 
-![502 SITAC](https://user-images.githubusercontent.com/9772437/115033056-439ee000-9eca-11eb-8e38-382169588c01.png)
 
 
 ## ATO
 
 |PACKAGE|NOM FLIGHT|MISSION|
 |--|--|--|
-| 503-01 | ACHILLE | Deep Strike (2 appareils)
+| 003-01 | ACHILLE | Deep Strike (1 à 2 appareils)
+| 003-02 | TALON | BARCAP (0 à 2 appareils)
 
 
 ## MISSION FLOW
@@ -57,21 +57,21 @@ Armement :
 - N/A
 
 Aéroports ouverts : 
-- 
+- Sochi
+- Gudauta
+- Kutaisi
 
 Nombre d'appareils : 
 - 1 seul appareil par participant.
-
 
 
 ## FREQ PLAN
 
 |NOM FLIGHT|FREQ|
 |--|--|
-|GREEN | V8 
+|ACHILLE | V12 
 |DIVERT | à determiner
 
 
 ## WHAT IF 
-
 - Vous perdez tous les appareils: échec de mission.
