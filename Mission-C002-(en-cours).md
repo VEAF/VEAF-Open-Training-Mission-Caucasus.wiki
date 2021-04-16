@@ -11,69 +11,92 @@ Copier / coller dans le chat de DCS :
 
 Avant le début de la mission :
 ```
-aucun
+/alias U38TLM3120086100 -shell
+/alias U38TLM3155087960 -shell
+/alias U38TLM3167086723 -point C503-1
 ```
 
 Avant le takeoff : 
 ```
-aucun
+/alias U38TLM3167086723 -transport, side red, size 5, defense 1, dest haristvala, patrol, spacing 0.5
+/alias U38TLM3894597626 -transport, side red, size 7, defense 0, dest C503-1, patrol, spacing 0.5
+/alias U38TLM3129085430 -infantry, side red, size 10, defense 0, spacing 0.5
+
 ```
 
 
 # briefing
 
 ## SITAC
-<IMAGE>
 
+Des forces hotiles tiennent la MOA de TSKIBULI. Ils viennent de recevoir un gros chargement de logistique par voix ferroviaire. 
+Notre but est d'appuyer l'assaut des forces ami en neutralisant l’électricité dans la zone et détruisant les points de logistique.
+
+![502 SITAC](https://user-images.githubusercontent.com/9772437/115033056-439ee000-9eca-11eb-8e38-382169588c01.png)
 
 
 ## ATO
 
 |PACKAGE|NOM FLIGHT|MISSION|
 |--|--|--|
-| PAC01 | BLUE | SEAD-Escorte (2 à 4 appareils)
-| PAC01 | GREEN | SEAD-Strike (2 appareils)
+| 502-01 | GREEN | Strike (2 à 4 appareils)
+
 
 ## MISSION FLOW
 
-- T1 : 
-- T2 : 
-- T3 : 
+- T1 : Départ
+- T2 : Strike simultané sur station nord et station sud
+- T3 : Strike sur les 3 bâtiments de logistique de la Zone Gare.
 - T4 : RTB
 
+Objectif facultatifs :
+- neutraliser les troupes ennemies dans le zone.
+- neutraliser les convois entre les 2 lacs.
 
 ## TARGET & OBJECTIVES
 
-<IMAGE>
 
 |MOA ZONE|DMPI|Valeur|
 |--|--|--|
-|MOZDOK|Piste|Fort|
-|MOZDOK|Tour|Fort|
-|MOZDOK|depots|Faible|
-|MOZDOK|Fuel depot|Moyen|
+|TSKIBULI|station nord |Fort|
+|TSKIBULI|station sud |Fort|
+|TSKIBULI|3 depots zone gare|Moyen|
+|TSKIBULI|convois|Faible|
+
+
+![502 Objectives](https://user-images.githubusercontent.com/9772437/115032804-04708f00-9eca-11eb-8a71-e2bc2770e616.png)
+
+Temps 1 : Vous devez neutraliser station nord et station sud en simultané. 1min d’écart maximum
+Temps 2 : vous devez détruire les bâtiments de la zone gare entouré en rouge. Attention, les autre bâtiments sont civils !
+
+Probabilité des défenses S/A : 
+- Presence AAA type ZU23 :  Trés forte
+- Présence de manpadds : peu probable.
+
 
 
 ## MANDATORIES & LIMITATIONS
 
-(limitations de la mission : zone, AB ouvertes, altitudes, types d'emports interdits)
+Armement : 
+- Il est interdit d'utiliser un TGP ou un Radar Sol pour cette mission
+- 1 seul TGP par flight au maximum (recommandé aucun TGV, attaques au visuel)
 
-Aeroports ouverts : 
-- Tbilisi Lochini
+Aéroports ouverts : 
+- Aucune restriction
+
+Nombre d'appareils : 
+- 1 seul appareil par participant.
 
 
-1 seul appareil par participant.
 
 ## FREQ PLAN
 
 |NOM FLIGHT|FREQ|
 |--|--|
-|BLUE| V5  
 |GREEN | V8 
-|PACKAGE/AWACS | U13
-|DIVERT (BESLAN) | U03
+|DIVERT | à determiner
 
 
 ## WHAT IF 
 
-condition de changmeent de la mission (echec, passage à l'objectif suivant, etc)
+- Vous perdez tous les appareils: échec de mission.
