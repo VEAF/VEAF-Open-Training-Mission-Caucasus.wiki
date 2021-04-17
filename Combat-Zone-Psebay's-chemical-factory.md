@@ -81,7 +81,7 @@ Engagement des unités A/A seulement si la menace est caractérisée :
 
 ## FLIGHTS PLANS
 
-**Plan de vol LION :**
+**Plan de vol Lion :**
 ![Lion](https://user-images.githubusercontent.com/82405497/115113810-64c80500-9f8c-11eb-908c-708d963324d0.png)
 ![Lion](https://user-images.githubusercontent.com/82405497/115113811-65f93200-9f8c-11eb-891f-88e024dbefca.png)
 
