@@ -33,8 +33,9 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 |Numero| Description | Type|Nombre d'aéronefs |menace|difficulté| durée estimée
 |--|--|--|--|--|--|--|
 | [C001](Mission-C001) | Attaque de Mozdok AB |SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo | 1h30
-| [C002](Mission-C002) | Neutralisation des lacs de Tkibuli | CAS | 2 à 3 | xxx | oo | 1h30
+| [C002](Mission-C002) | Neutralisation des lacs de Tkibuli | CAS | 2 à 3 | xxx | ooo | 1h30
 | [C003](Mission-C003) | Frappe d'une usine en profondeur | DEEP STRIKE / BARCAP |	1 à 4 |	xxxx 	|oooo 	|1h00
+| [C003](Mission-C004) | Strike sur ponts et FOB | STRIKE (+SEAD) |	1 à 4 |	xxx 	|oo 	|1h00
 
 ## missions voilures tournantes
 
