@@ -2,7 +2,7 @@
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-C102 |	Projection de troupes| 	2 à 4 helicos de transports| 	x 	|oo 	|2h00
+C102 |	Projection de troupes| 	1 à 4 helicos de transports| 	x 	|oo 	|2h00
 
 # parametrage 
 
