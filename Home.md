@@ -12,6 +12,7 @@ VEAF OpenTraining Caucasus is an open mission to practice aicraft training in th
 ### Missions (A/A)
 
 Missions could be launched from In-Game Radio Menu: F10 / VEAF / MISSIONS...
+See also [here](http://dcs.veaf.org:2727/missions/caucasus)
 
 ### Combat Zones (A/G)
 
