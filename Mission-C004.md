@@ -1,3 +1,8 @@
+/!\ MISSION EN COURS D'EDITION /!\
+/!\ MISSION EN COURS D'EDITION /!\
+/!\ MISSION EN COURS D'EDITION /!\
+/!\ MISSION EN COURS D'EDITION /!\
+
 # recapitulatif
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
