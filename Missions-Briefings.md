@@ -50,7 +50,6 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 | [C501](Mission-C501) | Interdiction / Extraction | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h15min
 | [C502](Mission-C502) | Escorte / CAS | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h15min
 
+## exemple mission vierge
 
-
-> exemple mission vierge
-> [mission exemple](Demo-mission)
+[mission exemple](Demo-mission)
