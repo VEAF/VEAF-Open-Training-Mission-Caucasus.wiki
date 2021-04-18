@@ -30,25 +30,25 @@ Difficulté  : représente la difficulté stratégique et l'organisation
 
 ## missions voilures fixes 
 
-|Numero|Type|Nombre d'aéronefs |menace|difficulté| durée estimée
-|--|--|--|--|--|--|
-| [C001](Mission-C001) | SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo | 1h30
-| [C002](Mission-C002) | CAS | 2 à 3 | xxx | oo | 1h30
-| [C003](Mission-C003) | DEEP STRIKE / BARCAP |	1 à 4 |	xxxx 	|oooo 	|1h00
+|Numero| Description | Type|Nombre d'aéronefs |menace|difficulté| durée estimée
+|--|--|--|--|--|--|--|
+| [C001](Mission-C001) | Attaque de Mozdok AB |SEAD STRIKE ESCORTE | 4 à 6 | xxxx | ooo | 1h30
+| [C002](Mission-C002) | Neutralisation des lacs de Tkibuli | CAS | 2 à 3 | xxx | oo | 1h30
+| [C003](Mission-C003) | Frappe d'une usine en profondeur | DEEP STRIKE / BARCAP |	1 à 4 |	xxxx 	|oooo 	|1h00
 
 ## missions voilures tournantes
 
-|Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
-|--|--|--|--|--|--|
-| C101 | Search and destroy |1 à 2 | x | o | 1h00
-|[C102](https://github.com/VEAF/VEAF-Open-Training-Mission/wiki/Mission-C102) | Projection de troupes | 1 à 4 | x | oo | 2h00
-| C103 | SAR (Search & rescue) |1 à 4 | xx | ooo | 1h00
+|Numero| Description |Type|Nombre d’aéronefs |menace|difficulté|durée estimée
+|--|--|--|--|--|--|--|
+| C101 |  |Search and destroy |1 à 2 | x | o | 1h00
+|[C102](Mission-C102) | Projection rapide de troupes | Transport | 1 à 4 | x | oo | 2h00
+| C103 |  |SAR (Search & rescue)  |1 à 4 | xx | ooo | 1h00
 
 ## mission mixtes (JAAT)
-|Numero|Type|Nombre d’aéronefs |menace|difficulté| durée estimée
-|--|--|--|--|--|--|
-| [C501](Mission-C501) | Interdiction / Extraction | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h15min
-| [C502](Mission-C502) | Escorte / CAS | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h15min
+|Numero|Description |Type|Nombre d’aéronefs |menace|difficulté| durée estimée
+|--|--|--|--|--|--|--|
+| [C501](Mission-C501) | EVASAN d'urgence |Interdiction / Extraction | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h15min
+| [C502](Mission-C502) | Escorter le convoi |Escorte / CAS | 1 à 2 Strike + 1 à 2 Helicoptères | xxx | oo | 1h15min
 
 ## exemple mission vierge
 
