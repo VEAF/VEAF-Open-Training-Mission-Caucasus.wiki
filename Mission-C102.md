@@ -1,0 +1,96 @@
+# recapitulatif
+
+|Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
+|--|--|--|--|--|--|
+C102 |	Projection de troupes| 	2 à 4 helicos de transports| 	x 	|oo 	|1h20
+
+# parametrage 
+
+Copier / coller dans le chat de DCS : 
+
+Au début de la mission :
+```
+/alias U38TMN2898519805 -transport!1200, side red, size 10, defense 0, dest kvemosba, spacing 0.5
+/alias U38TMN2900019800 -armor!1200, side red, size 3, defense 0, dest kvemosba, spacing 0.5, armor 1
+```
+
+Avant le takeoff : 
+```
+
+```
+
+Factultatif  : 
+```
+
+```
+
+
+# briefing
+
+## SITAC
+
+Les unités de recce nous ont transmises qu'un convoi ennemi se déplace en direction du tunnel MN31 au travers de la buffer zone.
+Nous troupes sol sont en mouvement mais n'arriveront pas assez rapidement.
+Votre objectif est de transporter suffisamment de troupes sur la zone du village de Kvemo-sba pour qu'ils interceptent ce convoi en attendant que les renforts sécuriseront la zone.
+
+![C102 TARGET](https://user-images.githubusercontent.com/9772437/115145702-32350f80-a053-11eb-825d-d713db434043.png)
+
+## ATO
+
+|PACKAGE|NOM FLIGHT|MISSION|
+|--|--|--|
+| 102-01 | JASON | Transport (2 à 4 appareils)
+
+
+
+
+## MISSION FLOW
+
+T1 : départ du FARP KASPI.
+T2 : Ravitaillement à la FOB JAVA 
+T3 : Projection des troupes sur Kvemo-sba
+T4 : RTB
+
+
+Objectif facultatifs :
+- aucun
+
+## TARGET & OBJECTIVES
+
+
+![C102 TARGET](https://user-images.githubusercontent.com/9772437/115145702-32350f80-a053-11eb-825d-d713db434043.png)
+
+
+Probabilité des défenses S/A : 
+- AAA : faible 
+
+
+
+
+## MANDATORIES & LIMITATIONS
+
+Armement : 
+- Gunner de portes, pour un engagement défensif (retour de feu). 
+Vous ne transportez aucun autre équipement pour maximiser votre capacité de cargo !
+
+![C102 TARGET](https://user-images.githubusercontent.com/9772437/115145702-32350f80-a053-11eb-825d-d713db434043.png)
+
+Aéroports ouverts : 
+- FARP kaspi
+- FOB JAVA
+
+Nombre d'appareils : 
+- 1 seul appareil par participant.
+
+
+
+## FREQ PLAN
+
+|NOM FLIGHT|FREQ|
+|--|--|
+|JAVON | V10 
+
+
+## WHAT IF 
+
+- Vous perdez tous les appareils: échec de mission.
