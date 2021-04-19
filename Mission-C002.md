@@ -29,7 +29,7 @@ Factultatif avant le takeoff (plus de defenses) :
 ```
 /alias U38TLM3314088860 -zu23, side red, radius 1000
 /alias U38TLM3314088860 -zu23, side red, radius 1000
-/alias U38TLM3129085430 -infantry, side red, size 10, defense 1, spacing 0.5
+/alias U38TLM3129085430 -infantry, side red, size 10, defense 4, spacing 0.5
 ```
 
 
