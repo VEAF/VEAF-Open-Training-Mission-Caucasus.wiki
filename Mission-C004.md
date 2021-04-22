@@ -55,8 +55,8 @@ Vous devez ralentir leur capacité de déploiement de notre côté du buffer en 
 ## MISSION FLOW
 
 - T1 : Départ
-- T2 : STRIKE sur les pont 004-01 et 004-02
-- T3 : STRIKE sur les batiment de la FOB 004-03 et 004-03
+- T2 : STRIKE sur les ponts 004-01 et 004-02
+- T3 : STRIKE sur les batiments de la FOB 004-03 et 004-03
 - T4 : RTB
 
 Objectif facultatifs :
@@ -66,10 +66,10 @@ Objectif facultatifs :
 ## TARGET & OBJECTIVES
 
 
-|MOA ZONE|DMPI|Valeur|
-|--|--|--|
-|BUFFER-04|Pont routier 004-01 |Fort|
-|BUFFER-04|Pont routier 004-02 |Fort|
+|MOA ZONE|DMPI|Valeur|coordonnées|alt|
+|--|--|--|--|--|
+|BUFFER-04|Pont routier 004-01 |Fort|N42°37.885 E044°05.430 // 38T MN25425 20280|6574fr
+|BUFFER-04|Pont routier 004-02 |Fort|N42°38.536 E044°06.600 // 38T MN27036 21474|6628fr
 |BUFFER-03|FOB HQ 004-03 |Moyen|
 |BUFFER-03|FOB Logistique 004-04 |Faible|
 
