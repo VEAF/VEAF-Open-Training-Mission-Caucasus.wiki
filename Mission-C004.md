@@ -75,6 +75,7 @@ Objectif facultatifs :
 
 
 ![C004 TARGET01](https://user-images.githubusercontent.com/9772437/115155552-d4b7b780-a080-11eb-8408-fceeb446bbab.png)
+![C004 TARGET02](https://user-images.githubusercontent.com/9772437/115700586-1db08a00-a367-11eb-91e5-721eb5217bd7.png)
 
 
 
