@@ -17,7 +17,7 @@ Avant le début de la mission :
 /alias U38TMN1512028000 -transport, side red, size 5, defense 0, spacing 0.5
 /alias U38TMN1845038290 -transport, side red, defense 4
 /alias U38TMN2703021480 -transport, side red, dest U38TMN1644527965, patrol, size 7, defense 2
-/alias U38TMN1845038290 -transport, side red, dest U38TMN2529820390, patol, size 10, spacing 0.5
+/alias U38TMN1845038290 -transport, side red, dest U38TMN2529820390, patrol, size 10, spacing 0.5
 ```
 
 
