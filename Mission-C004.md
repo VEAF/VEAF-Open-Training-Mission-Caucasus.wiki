@@ -109,10 +109,10 @@ Nombre d'appareils :
 ## WHAT IF 
 
 échec de mission :
-- Vous mettez plus de 1h00 entre le passage cockpit et la neutralisation des cibles.
+- Vous mettez plus de 1h00 entre le passage cockpit et la neutralisation des MOA.
 - Vous perdez tous les appareils.
 - Vous touchez de bâtiments différents de ceux du brief (civils).
 
-Mission reussie : 
-- plus de 50% des objectif de chaque MOA sont detruits.
+Neutralisation des MOA  : 
+- plus de 50% des objectifs d'un MOA sont detruits.
 
