@@ -74,6 +74,10 @@ Objectif facultatifs :
 
 ![502 Objectives](https://user-images.githubusercontent.com/9772437/115032804-04708f00-9eca-11eb-8a71-e2bc2770e616.png)
 
+- SUD  - 42.17.650 / 042.57.475
+- NORD - 42.22.675 / 043.02.190
+- GARE - 38T LM 336 892
+
 Temps 1 : Vous devez neutraliser station nord et station sud en simultané. 1min d’écart maximum
 
 Temps 2 : vous devez détruire les bâtiments de la zone gare entouré en rouge. Attention, les autre bâtiments sont civils !
