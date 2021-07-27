@@ -51,7 +51,7 @@ Vous avez au maximum 2h pour cette mission sinon les troupes seront considérée
 
 ### AVIONS EN STRIKE : 
 
-- Vous devez interdire le village  et engager tout groupe de déplaçant vers le sud sur l'axe 18.
+- Vous devez interdire le village  et engager tout groupe se déplaçant vers le sud sur l'axe 18.
 - Le village de Kur Sairme doit être protégé jusqu'à l'extraction par PENELOPE-1.
 
 - Optionnel : search & destroy des deux convois. 
