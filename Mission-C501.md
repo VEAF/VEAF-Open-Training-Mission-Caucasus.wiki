@@ -11,10 +11,7 @@ Copier / coller dans le chat de DCS ligne par ligne :
 
 Avant de décoller
 ```
-/alias U38TLM1300041700 -longsmoke, repeat 10, color blue
-/alias U38TLM1301041710 -infantry, side blue, size 5
-/alias U38TLM2040053930 -convoy, side red, size 7, defense 2, dest kursairme
-/alias U38TLM2738549911 -convoy, side red, size 5, defense 1, dest kursairme
+/alias -c501, password briefingcaucasus21
 ```
 
 # briefing
