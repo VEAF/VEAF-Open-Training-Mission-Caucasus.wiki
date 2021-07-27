@@ -11,25 +11,17 @@ Copier / coller dans le chat de DCS :
 
 Avant le début de la mission :
 ```
-/alias U38TLM3120086100 -shell
-/alias U38TLM3155087960 -shell
-/alias U38TLM3167086723 -point C503-1
+/alias -c002-1, password briefingcaucasus21
 ```
 
 Avant le takeoff : 
 ```
-/alias U38TLM3167086723 -transport, side red, size 5, defense 1, dest haristvala, patrol, spacing 0.5
-/alias U38TLM3894597626 -transport, side red, size 7, defense 0, dest C503-1, patrol, spacing 0.5
-/alias U38TLM3129085430 -infantry, side red, size 10, defense 0, spacing 0.5
-/alias U38TLM3314088860 -zu23, side red, radius 1000
-/alias U38TLM3342089320 -transport, side red, size 10, defense 0, spacing 0.5
+/alias -c002-2, password briefingcaucasus21
 ```
 
 Factultatif avant le takeoff (plus de defenses) : 
 ```
-/alias U38TLM3314088860 -zu23, side red, radius 1000
-/alias U38TLM3314088860 -zu23, side red, radius 1000
-/alias U38TLM3129085430 -infantry, side red, size 10, defense 4, spacing 0.5
+/alias -c002-3, password briefingcaucasus21
 ```
 
 
