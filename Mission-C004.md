@@ -11,13 +11,7 @@ Copier / coller dans le chat de DCS :
 
 Avant le début de la mission :
 ```
-/alias U38TMN2703021480 -infantry, side red, size 10, defense 2, spacing 0.5, armor 1
-/alias U38TMN2529820390 -infantry, side red, size 10, defense 2, spacing 0.5, armor 1
-/alias U38TMN1520028060 -armor, side red, size 5, defense 5
-/alias U38TMN1512028000 -transport, side red, size 5, defense 0, spacing 0.5
-/alias U38TMN1845038290 -transport, side red, defense 4
-/alias U38TMN2703021480 -transport, side red, dest U38TMN1644527965, patrol, size 7, defense 2
-/alias U38TMN1845038290 -transport, side red, dest U38TMN2529820390, patrol, size 10, spacing 0.5
+/alias -c004, password briefingcaucasus21
 ```
 
 
