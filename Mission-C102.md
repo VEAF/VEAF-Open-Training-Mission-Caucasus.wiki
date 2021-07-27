@@ -10,18 +10,7 @@ Copier / coller dans le chat de DCS :
 
 Au début de la mission :
 ```
-/alias U38TMN2898519805 -transport!1200, side red, size 10, defense 0, dest kvemosba, spacing 0.5
-/alias U38TMN2900019800 -armor!1200, side red, size 2, defense 0, dest kvemosba, spacing 0.5, armor 1
-```
-
-Avant le takeoff : 
-```
-
-```
-
-Factultatif  : 
-```
-
+/alias -c102, password briefingcaucasus21
 ```
 
 
