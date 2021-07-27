@@ -25,22 +25,12 @@ Copier / coller dans le chat de DCS ligne par ligne :
 
 Avant de décoller
 ```
-/alias U37TEJ78702220 -infantry, armor 0, defense 0, multiplier 3, side red
-/alias U37TEJ81432718 -infantry, defense 0, multiplier 3, side red
-/alias U37TEJ84873017 -infantry, defense 0, multiplier 3, side red
-/alias U37TEJ87673163 -infantry, defense 1, armor 2, multiplier 2, side red
-/alias U37TEJ90003260 -armor, defense 1, side red
-/alias U37TEJ90003260 -infantry, side red
-/alias U37TEJ74911126 -convoy, side blue, armor 0, defense 0, dest FARP KRASNAYA EJ93
+/alias -c502, password briefingcaucasus21
 ```
 
 Aides possibles (pour training):
 ```
-/alias U37TEJ78702220 -smoke, color red
-/alias U37TEJ81432718 -smoke, color red
-/alias U37TEJ84873017 -smoke, color red
-/alias U37TEJ87673163 -smoke, color red
-/alias U37TEJ90003260 -smoke, color red
+/alias -c502-help, password briefingcaucasus21
 ```
 
 # briefing
