@@ -9,21 +9,9 @@ C003| DEEP STRIKE |	1 à 4 |	xxxx 	|oooo 	|1h00
 
 Copier / coller dans le chat de DCS : 
 
-Avant le début de la mission :
-```
-
-
-```
-
 Avant le takeoff : 
 ```
-/alias U37TGJ3229065410 -sa8!2400, radius 1500
-/alias U37TGJ3229065410 -sa13!2400, radius 1500
-/alias U37TGJ3263068240 -sa6!2400
-/alias U37TGJ3263068240 -sa13!2400, radius 2000
-/alias U37TGJ1513065710 -sa6!2400
-/alias U37TGJ3200067600 -sa8!2400
-/alias U37TGJ3405061500 -sa8!2400                                                                                                                                                                                                                                                                            
+/alias -c003, password briefingcaucasus21
 ```
 
 
