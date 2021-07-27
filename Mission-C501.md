@@ -11,7 +11,7 @@ Copier / coller dans le chat de DCS ligne par ligne :
 
 Avant de décoller
 ```
-/alias U38TLM1300041700 -smoke, color blue
+/alias U38TLM1300041700 -longsmoke, repeat 10, color blue
 /alias U38TLM1301041710 -infantry, side blue, size 5
 /alias U38TLM2040053930 -convoy, side red, size 7, defense 2, dest kursairme
 /alias U38TLM2738549911 -convoy, side red, size 5, defense 1, dest kursairme
@@ -22,7 +22,7 @@ Avant de décoller
 ## SITAC
 
 Les troupes de ULYSSE42 ont été touchées par des tirs d'artillerie ennemie et se sont repliés sur la zone d'EVAC de Kur Sairme (N41°54'18" E042°44'43" // 38T LM 13000 41700)
-Deux convois convois de véhicules contenant des menaces sol/air est en progression à minimum de 25min de leur position. Faîtes vite !
+Deux convois de véhicules contenant des menaces sol/air sont en progression à moins de 25min de leur position. Faites vite !
 
 Vous devez interdire la zone et permettre l'extraction des troupes puis les amener au MASH le plus proche (Kutaisi Air Base).
 
