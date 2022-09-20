@@ -12,7 +12,7 @@ NA
 # briefing
 
 ## SITAC
-Des combats intenses entre forces terrestres alliées et ennemies sont en cours. Nous devons impérativement soutenir nos troupes 
+Des combats intenses entre forces terrestres alliées et ennemies sont en cours. Nous devons impérativement soutenir nos troupes.  
 Les coordonnées de la zone de combat sont : 
 * Alt: 1200 ft
 * UTM: 38T MP 760 134
