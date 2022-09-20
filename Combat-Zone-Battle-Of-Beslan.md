@@ -2,7 +2,7 @@
 
 |Numero|Type|Nombre d’aéronefs |menace|difficulté|durée estimée
 |--|--|--|--|--|--|
-| TBD |SEAD CAS STRIKE | 6 à 12 | A/A S/A | facile | 2h00
+| TBD |SEAD CAS STRIKE | 6 à 12 | A/A S/A | oo | 2h00
 
 
 # parametrage 
