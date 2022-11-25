@@ -28,8 +28,6 @@ Les installations alliées les plus proches de la zone de combat sont :
 * [Sochi Airport](Sochi): 213/56
 * [Gudauta Airport](Gudauta): 184/66
 
-![Screen_201204_154258](https://user-images.githubusercontent.com/10455897/101176891-6cbf8200-3647-11eb-9395-5c0842584d11.png)
-
 ## ATO
 
 |PACKAGE|NOM FLIGHT|MISSION|
@@ -57,19 +55,19 @@ Les affrontements ont lieu dans la zone zone Tango, au nord des installations de
 |SOUTH|EWR|Moyen|
 |SOUTH|Autres unités|Faible|
 
-[Zones](https://user-images.githubusercontent.com/172286/203966173-bb05b0a7-ea3e-462a-9e6e-792650e6d860.png)
+![Zones](https://user-images.githubusercontent.com/172286/203966173-bb05b0a7-ea3e-462a-9e6e-792650e6d860.png)
 
 ### Zone NORTH
 
 La zone NORTH est encombrée par une ligne électrique qui compliquera les engagements ; prévoir des caps précis !
 
-[Zone NORTH](https://user-images.githubusercontent.com/172286/203966199-febc0731-be02-4455-bf83-e71583e3d980.png)
+![Zone NORTH](https://user-images.githubusercontent.com/172286/203966199-febc0731-be02-4455-bf83-e71583e3d980.png)
 
 ### Zone SOUTH
 
 La zone SOUTH est juste sous le sommet d'un relief ; prévoir des caps précis !
 
-[Zone SOUTH](https://user-images.githubusercontent.com/172286/203966217-626b6fdf-ca40-4d4c-8b10-b4e107cddc16.png)
+![Zone SOUTH](https://user-images.githubusercontent.com/172286/203966217-626b6fdf-ca40-4d4c-8b10-b4e107cddc16.png)
 
 ## THREATS
 
