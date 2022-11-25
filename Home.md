@@ -22,6 +22,7 @@ Combat Zones could be spawned from In-Game Radio Menu: F10 / VEAF / COMBAT ZONES
 * [Battle of Beslan](Combat-Zone-Battle-Of-Beslan)
 * [Kobuleti Training Range](Combat-Zone-Kobuleti-Training-Range)
 * [Road Block KM91](Combat-Zone-Road-Block-KM91)
+* [SA-15 Training Range](Combat-Zone-SA15-Training-Range)
 
 ## Blue Bases
 
